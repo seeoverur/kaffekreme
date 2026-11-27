@@ -3,18 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sweet Palm Coffee - Official Menu Highlights</title>
-    <!-- Load Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <title>Best Cafe on King Street, Charleston SC | Charleston Cafe Picks</title>
+    <meta name="description" content="Our top cafe pick in downtown Charleston, SC: signature lattes, espresso classics, and Southern-inspired drinks on King Street, plus more local coffee shops worth a visit.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
     <style>
-        /* Custom Styles for Black & Blue Theme */
         body {
-            background-color: #0d1117; /* Dark Black/Graphite Background */
-            color: #E6E6FA; /* Light Lavender/Off-White for readability */
+            background-color: #0d1117;
+            color: #E6E6FA;
             font-family: 'Inter', sans-serif;
         }
-        .text-blue-accent { color: #00BFFF; } /* Deep Sky Blue for accents */
-        .bg-card-dark { background-color: #161b22; } /* Slightly lighter card background */
+        .text-blue-accent { color: #00BFFF; }
+        .bg-card-dark { background-color: #161b22; }
         .btn-custom {
             background-color: #00BFFF;
             border-color: #00BFFF;
@@ -33,191 +32,93 @@
             padding-bottom: 0.5rem;
             display: inline-block;
         }
+        .article p { color: #c9d1d9; line-height: 1.8; }
+        .article a { color: #00BFFF; text-decoration: none; }
+        .article a:hover { color: #fff; text-decoration: underline; }
+        .badge-pick {
+            background-color: #00BFFF;
+            color: #0d1117;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+        }
     </style>
 </head>
 <body>
 
-    <!-- Header & Navigation -->
+    <!-- Header -->
     <header class="bg-card-dark shadow-lg sticky-top">
         <div class="container py-3 d-flex justify-content-between align-items-center">
-            <h1 class="h3 mb-0 text-blue-accent fw-bold">SWEET PALM COFFEE</h1>
-            <a href="https://www.sweetpalmcoffee.com/" class="btn btn-custom rounded-pill">
-                Sweet Palm Coffee
-            </a>
+            <span class="h4 mb-0 text-blue-accent fw-bold">CHARLESTON CAFE PICKS</span>
+            <nav class="d-none d-md-flex gap-4 small">
+                <a href="#our-pick" class="text-secondary text-decoration-none">Our Pick</a>
+                <a href="#what-to-order" class="text-secondary text-decoration-none">What to Order</a>
+                <a href="#more-cafes" class="text-secondary text-decoration-none">More Cafes</a>
+            </nav>
         </div>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="text-center py-5 bg-card-dark">
-        <div class="container">
-            <h2 class="display-3 fw-bolder text-white mb-3">The Art of the Brew</h2>
+        <div class="container" style="max-width: 820px;">
+            <h1 class="display-4 fw-bolder text-white mb-3">The Best Cafe on King Street</h1>
             <p class="lead text-blue-accent">
-                Welcome to our definitive guide to the artisanal coffee and tea menu from Sweet Palm Coffee. We invite you to explore the rich, complex flavors of our expertly crafted beverages, from essential espresso classics to our unique, local-inspired signature lattes. This page is dedicated to highlighting the precision, quality, and passion that goes into every cup we serve.
-            </p>
-            <p class="fs-6 text-secondary fst-italic">
-                Discover your next favorite drink and see why our loyal customers rave about our commitment to the perfect coffee experience.
+                Charleston has no shortage of good coffee. If you only have time for one stop downtown, this is the one we send people to.
             </p>
         </div>
     </section>
 
-    <!-- Main Menu Content -->
-    <main class="container py-5">
-        <div class="row mb-5">
-            <div class="col-12">
-                <h3 class="h2 fw-bold text-center mb-5 menu-title-border">Café Classics: The Foundation</h3>
-            </div>
-            
-            <!-- Café Classics Loop -->
-            <div class="col-md-6 col-lg-4 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Espresso</h4>
-                    <p class="text-secondary mb-2">A bold, concentrated shot of rich, smooth coffee. The essential building block for many of our beloved drinks, providing a powerful and flavorful base that sets the standard for quality.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Cortado</h4>
-                    <p class="text-secondary mb-2">Perfectly balanced, featuring equal parts espresso and steamed milk for a smooth, velvety texture. This drink highlights the quality of the espresso with minimal dilution.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Cappuccino</h4>
-                    <p class="text-secondary mb-2">The classic foam experience: espresso with equal parts steamed milk and luxuriously thick, frothy foam. A timeless favorite for those who enjoy a lighter, airy milk component.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Flat White</h4>
-                    <p class="text-secondary mb-2">Rich espresso combined with velvety microfoam for a creamy, smooth coffee. It’s slightly stronger than a latte, offering a refined taste for the true coffee enthusiast.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Latte</h4>
-                    <p class="text-secondary mb-2">Our standard offering: espresso with steamed milk, lightly layered with foam. A versatile and comforting drink, ideal for adding custom syrups and flavors.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Mocha</h4>
-                    <p class="text-secondary mb-2">A delightful fusion of espresso, gourmet chocolate, and steamed milk, traditionally topped with a light layer of foam. It’s the perfect blend of coffee richness and sweet indulgence.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Americano</h4>
-                    <p class="text-secondary mb-2">A simple yet potent choice: espresso diluted with hot water. This preparation allows the full flavor of the espresso blend to shine through in a volume similar to drip coffee.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Drip Coffee</h4>
-                    <p class="text-secondary mb-2">Our freshly brewed coffee, chosen for its clean, rich, and consistent flavor profile. A daily staple, perfect for those needing a reliable and satisfying caffeine boost.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Cold Brew</h4>
-                    <p class="text-secondary mb-2">Smooth, intensely flavorful, and slow-steeped for over 12 hours. Served chilled, our Cold Brew offers lower acidity and a natural sweetness, making it incredibly refreshing.</p>
-                </div>
-            </div>
+    <main class="container py-5 article" style="max-width: 900px;">
 
-            <!-- Signature Lattes -->
-            <div class="col-12 mt-5">
-                <h3 class="h2 fw-bold text-center mb-5 menu-title-border">Signature Lattes: Flavor Innovation</h3>
-                <p class="lead text-center text-secondary mb-4">
-                    Our signature line showcases creative flavor combinations available with either our strong espresso or premium, vibrant matcha. These unique blends elevate the standard latte experience into a truly memorable dessert-in-a-cup.
-                </p>
-            </div>
-            
-            <div class="col-md-6 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Sweet Palm Latte</h4>
-                    <p class="text-secondary mb-2">Our namesake beverage, featuring a unique, house-made syrup blended perfectly with creamy espresso or matcha. This proprietary flavor captures the essence of Sweet Palm.</p>
-                </div>
-            </div>
-            <div class="col-md-6 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Vanilla Cream Latte</h4>
-                    <p class="text-secondary mb-2">A rich and creamy base of espresso or matcha topped with our signature smooth vanilla cold foam. The contrast between the warm drink and the cold topping is exquisite.</p>
-                </div>
-            </div>
-            <div class="col-md-6 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Salted Caramel Latte</h4>
-                    <p class="text-secondary mb-2">Sweet caramel and sea salt layered over a shot of espresso or smooth matcha. The interplay of sweet and savory notes is highly addictive.</p>
-                </div>
-            </div>
-            <div class="col-md-6 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Southern Pecan Praline Latte</h4>
-                    <p class="text-secondary mb-2">Toasty pecan and rich caramel flavors combine with espresso or matcha to deliver a decadent, regional dessert-inspired treat. A true taste of the South in a mug.</p>
-                </div>
-            </div>
-            <div class="col-md-6 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Sweet Palm Macchiato</h4>
-                    <p class="text-secondary mb-2">A layered masterpiece starting with milk, our proprietary Sweet Palm syrup, and espresso poured on top, finished with a golden caramel drizzle for visual appeal and flavor complexity.</p>
-                </div>
-            </div>
-            <div class="col-md-6 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Banana Pudding Latte</h4>
-                    <p class="text-secondary mb-2">This dessert-inspired latte uses a blend of banana and vanilla flavors mixed into the milk, resulting in a comforting and sweet beverage reminiscent of the classic Southern dessert.</p>
-                </div>
-            </div>
+        <!-- Our Pick -->
+        <section id="our-pick" class="mb-5">
+            <span class="badge badge-pick rounded-pill px-3 py-2 mb-3">OUR TOP PICK</span>
+            <h2 class="h2 fw-bold text-white mb-4">Sweet Palm Cafe, 471 King Street</h2>
+            <p>
+                Upper King is packed with places to grab a drink, but few manage to get both the classics and the creative stuff right. <a href="https://sweetpalmcafe.com/" target="_blank" rel="noopener">Sweet Palm Cafe</a> does. The espresso is bold and clean, the milk work is careful, and the signature lattes lean into Southern flavors without tipping into syrup overload. Every signature drink can be made with espresso or matcha, which makes it an easy stop for groups with mixed tastes.
+            </p>
+            <p>
+                It sits right in the middle of the King Street shopping stretch, so it works as a morning kickoff, a midday reset between stores, or a cold drink to carry on a walk through downtown. Seasonal specials rotate through the year, so there is usually something new on the board.
+            </p>
+            <a href="https://sweetpalmcafe.com/" target="_blank" rel="noopener" class="btn btn-custom rounded-pill px-4 mt-2">View the Menu</a>
+        </section>
 
-            <!-- Tea & Refreshers Section -->
-            <div class="col-12 mt-5">
-                <h3 class="h2 fw-bold text-center mb-5 menu-title-border">Tea, Chai, and Refreshers</h3>
-                <p class="lead text-center text-secondary mb-4">
-                    For those who prefer a non-coffee boost, our tea and refresher menu offers sophisticated and energizing options. These range from traditional, calming infusions to vibrant, plant-based energy drinks.
-                </p>
-            </div>
-            <div class="col-md-6 col-lg-4 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Chai Latte</h4>
-                    <p class="text-secondary mb-2">A warming infusion of spiced black tea with cinnamon and cardamom, steamed together with milk. This aromatic blend is deeply comforting and subtly sweet.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Carolina Sweet Tea</h4>
-                    <p class="text-secondary mb-2">Our nod to regional tradition: classic Southern-style iced tea, perfectly steeped and sweetened to be crisp and refreshing on any Charleston day.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4 mb-4">
-                <div class="bg-card-dark p-4 rounded shadow-sm">
-                    <h4 class="fs-5 fw-bold text-blue-accent">Pink Palm Energy</h4>
-                    <p class="text-secondary mb-2">A highly popular, plant-based energy drink featuring bright Strawberry and exotic Dragonfruit. A guilt-free way to recharge your day.</p>
-                </div>
-            </div>
+        <!-- What to Order -->
+        <section id="what-to-order" class="mb-5">
+            <h2 class="h3 fw-bold mb-4 menu-title-border">What to Order</h2>
+            <p>
+                Start with the house signature, the <strong class="text-white">Sweet Palm Latte</strong>, built on a house-made syrup you won't find anywhere else. Its layered cousin, the <strong class="text-white">Sweet Palm Macchiato</strong>, stacks milk, that same syrup, and espresso, then finishes with a caramel drizzle. For something closer to dessert, the <strong class="text-white">Southern Pecan Praline Latte</strong> brings toasty pecan and caramel, and the <strong class="text-white">Banana Pudding Latte</strong> blends banana and vanilla into the milk for a nod to the classic Southern dish.
+            </p>
+            <p>
+                The <strong class="text-white">Vanilla Cream Latte</strong> is topped with vanilla cold foam, and the <strong class="text-white">Salted Caramel Latte</strong> hits the sweet-and-salty balance well. Purists are covered too: espresso, cortado, cappuccino, flat white, Americano, drip, and a cold brew steeped for more than 12 hours that drinks smooth and low in acidity.
+            </p>
+            <p>
+                Skipping coffee? The <strong class="text-white">Chai Latte</strong> is warm and lightly spiced with cinnamon and cardamom, the <strong class="text-white">Carolina Sweet Tea</strong> is the real Southern-style thing, and the <strong class="text-white">Pink Palm Energy</strong>, a plant-based strawberry and dragonfruit refresher, is a favorite on hot Charleston afternoons.
+            </p>
+        </section>
 
-            <!-- Full Menu Call to Action -->
-            <div class="col-12 text-center mt-5 pt-3">
-                <p class="lead text-white mb-4">
-                    To view pricing, explore seasonal offerings (like our Gingerbread Latte and Pumpkin King), or place an order, please click the link below to visit the full Sweet Palm Coffee website.
-                </p>
-                <a href="https://www.sweetpalmcoffee.com/" class="btn btn-custom btn-lg rounded-pill shadow-lg">
-                    See Full Menu & Order Online
-                </a>
-            </div>
-        </div>
+        <!-- More Cafes -->
+        <section id="more-cafes" class="mb-5 bg-card-dark p-4 p-md-5 rounded">
+            <h2 class="h3 fw-bold mb-4 menu-title-border">More Charleston Cafes Worth a Visit</h2>
+            <p>
+                If you're working through the downtown coffee scene, a few other local spots round out a good day. <a href="https://www.kuducoffeeandcraftbeer.com/" target="_blank" rel="noopener">Kudu Coffee &amp; Craft Beer</a>, just off King, has a big shaded courtyard that's ideal for slowing down. <a href="https://www.thedailycharleston.com/" target="_blank" rel="noopener">The Daily</a> on upper King pairs specialty coffee with smoothies and grab-and-go breakfast, and <a href="https://www.babasoncannon.com/" target="_blank" rel="noopener">Babas on Cannon</a> brings a European cafe-bar feel a few blocks over.
+            </p>
+            <p>
+                Closer to the historic district, <a href="https://www.harkencafe.com/" target="_blank" rel="noopener">Harken Cafe</a> on Queen Street is a cozy stop for coffee and baked goods, while <a href="https://www.secondstatecoffee.com/" target="_blank" rel="noopener">Second State Coffee</a> on Beaufain Street keeps things simple with carefully sourced, house-roasted beans. If you have a car, <a href="https://www.mercandmash.com/" target="_blank" rel="noopener">Mercantile and Mash</a> inside the Cigar Factory on East Bay offers a rare downtown perk: free parking.
+            </p>
+        </section>
+
     </main>
 
     <!-- Footer -->
-    <footer class="bg-card-dark py-4 mt-auto">
+    <footer class="bg-card-dark py-4">
         <div class="container text-center">
-            <p class="mb-0 text-secondary small">
-                &copy; 2024 Sweet Palm Coffee Menu Highlights. |
-                <a href="https://www.sweetpalmcoffee.com/" class="text-blue-accent text-decoration-none hover:text-white">Main Sweet Palm Site</a> | 
-                <a href="https://sweetpalmevents.com" class="text-blue-accent text-decoration-none hover:text-white">Sweet Palm Events</a>
+            <p class="mb-2 text-secondary small">
+                Charleston Cafe Picks is an independent recommendation site and is not affiliated with the businesses listed.
             </p>
+            <p class="mb-0 text-secondary small">&copy; 2026 Charleston Cafe Picks</p>
         </div>
     </footer>
 
-    <!-- Bootstrap 5 JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
 </body>
 </html>
